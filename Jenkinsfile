@@ -18,7 +18,7 @@ pipeline{
         }
         stage('build and deploy'){
             steps{
-                bat '"C:\Users\SANDEEP\AppData\Local\Programs\DockerDesktop\resources\bin\docker-compose.exe" up -d --build'
+                bat "C:\Users\SANDEEP\AppData\Local\Programs\DockerDesktop\resources\bin\docker-compose.exe"
             }
         }
     }
